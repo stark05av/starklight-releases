@@ -6,7 +6,7 @@ A lighting console for churches, by Stark AV.
 
 | | |
 | --- | --- |
-| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 108)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
+| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 125)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
 | **StarkLight for Claude** | [Download the Claude connector](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight-for-Claude.mcpb) · for Claude Desktop |
 
 ## Install StarkLight
@@ -33,8 +33,8 @@ For Claude Code, run this in a terminal once StarkLight is in Applications:
 claude mcp add --scope user starklight -- /Applications/StarkLight.app/Contents/MacOS/starklight-mcp
 ```
 
-## What's new in 0.9.0 (build 108)
+## What's new in 0.9.0 (build 125)
 
-The Dock icon stays red while StarkLight is open.
+Claude can read your Planning Center service plan and build a draft cue list from it, matched to the songs' builds and drops. Effects have a speed slider, their own brightness, and smoothness for Sparkle. You can set how a light looks on screen by matching it to what looks white in the room. Lightkey import can bring in just the presets, onto the lights already in your show. Claude can also make a run-through video of a service, but only after you turn that on in Remote › Claude.
 
 [Every version](https://github.com/stark05av/starklight-releases/releases)
