@@ -6,7 +6,7 @@ A lighting console for churches, by Stark AV.
 
 | | |
 | --- | --- |
-| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 134)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
+| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 141)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
 | **StarkLight for Claude** | [Download the Claude connector](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight-for-Claude.mcpb) · for Claude Desktop |
 
 ## Install StarkLight
@@ -33,8 +33,8 @@ For Claude Code, run this in a terminal once StarkLight is in Applications:
 claude mcp add --scope user starklight -- /Applications/StarkLight.app/Contents/MacOS/starklight-mcp
 ```
 
-## What's new in 0.9.0 (build 134)
+## What's new in 0.9.0 (build 141)
 
-You can save a song's lighting and use it again: right-click a cue and choose Save Song, or add a saved song to any cue list from the Songs button. Songs from Planning Center pick up their saved lighting by name. The 3D view no longer flickers on rows of matching lights. ProPresenter can run the lights over MIDI: StarkLight shows up as a MIDI device called "StarkLight", one "Lights GO" macro steps through the cue list, and each look can learn its own note on the Remote › MIDI tab.
+Moving heads: reverse pan, tilt or zoom on any light that runs backwards, a pad that moves heads from where they are, Fine, Fan and zoom buttons. The 3D view now looks more like the room.
 
 [Every version](https://github.com/stark05av/starklight-releases/releases)
