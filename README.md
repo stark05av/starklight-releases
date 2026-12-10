@@ -6,7 +6,7 @@ A lighting console for churches, by Stark AV.
 
 | | |
 | --- | --- |
-| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 141)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
+| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 157)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
 | **StarkLight for Claude** | [Download the Claude connector](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight-for-Claude.mcpb) · for Claude Desktop |
 
 ## Install StarkLight
@@ -33,8 +33,8 @@ For Claude Code, run this in a terminal once StarkLight is in Applications:
 claude mcp add --scope user starklight -- /Applications/StarkLight.app/Contents/MacOS/starklight-mcp
 ```
 
-## What's new in 0.9.0 (build 141)
+## What's new in 0.9.0 (build 157)
 
-Moving heads: reverse pan, tilt or zoom on any light that runs backwards, a pad that moves heads from where they are, Fine, Fan and zoom buttons. The 3D view now looks more like the room.
+Presets and song templates, a Show Library start page, Ask StarkLight help, and ProPresenter's MIDI device now stays connected after StarkLight restarts.
 
 [Every version](https://github.com/stark05av/starklight-releases/releases)
