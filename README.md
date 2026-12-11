@@ -6,7 +6,7 @@ A lighting console for churches, by Stark AV.
 
 | | |
 | --- | --- |
-| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 174)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
+| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 180)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
 | **StarkLight for Claude** | [Download the Claude connector](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight-for-Claude.mcpb) · for Claude Desktop |
 
 ## Install StarkLight
@@ -33,8 +33,8 @@ For Claude Code, run this in a terminal once StarkLight is in Applications:
 claude mcp add --scope user starklight -- /Applications/StarkLight.app/Contents/MacOS/starklight-mcp
 ```
 
-## What's new in 0.9.0 (build 174)
+## What's new in 0.9.0 (build 180)
 
-New Looks page: backlit keys you can arrange in pages and folders, split into Weekend, Youth and Special. Looks can now stack like Lightkey buttons (a colour or level on top of what's up), with their own fade in, fade out and linked looks, and Lightkey Live panels import as Looks pages. Also: a Save Song button, Save as Song Template, show templates you can pick and edit, and a Need help? button in the corner.
+Fixes StarkLight closing when the Looks tab opens. Stacked looks now change the LED walls. Friendlier first run: calm Output is off bar, Need help? search works as you type, Save First when replacing a show, and setup guide fixes.
 
 [Every version](https://github.com/stark05av/starklight-releases/releases)
