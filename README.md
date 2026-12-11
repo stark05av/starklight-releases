@@ -6,7 +6,7 @@ A lighting console for churches, by Stark AV.
 
 | | |
 | --- | --- |
-| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 180)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
+| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 182)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
 | **StarkLight for Claude** | [Download the Claude connector](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight-for-Claude.mcpb) · for Claude Desktop |
 
 ## Install StarkLight
@@ -15,7 +15,7 @@ A lighting console for churches, by Stark AV.
 2. Drag **StarkLight** onto the **Applications** folder next to it.
 3. Open StarkLight from Applications. The first time, it opens a demo show with its output off, so nothing changes on stage until you set up your lights.
 
-**Updates come by themselves.** StarkLight checks for new versions, gets them ready in the background and asks before installing (or any time: **StarkLight › Check for Updates…**). It never downloads or installs in Sunday Mode, and the version you had is kept in case you need it back.
+**Updates come by themselves.** StarkLight checks for new versions, gets them ready in the background and asks before installing (or any time: **StarkLight › Check for Updates…**). It never downloads or installs in Service Mode, and the version you had is kept in case you need it back.
 
 ## Let Claude run the lights
 
@@ -25,7 +25,7 @@ You need StarkLight open on the same Mac, and [Claude Desktop](https://claude.ai
 2. Claude Desktop shows the StarkLight connector. Click **Install**.
 3. In StarkLight, turn on **Remote › Claude › Let Claude control StarkLight**.
 
-Then ask Claude things like "make the stage a slow blue-to-purple waterfall" or "build a cue list for Sunday". In Sunday Mode Claude can only look.
+Then ask Claude things like "make the stage a slow blue-to-purple waterfall" or "build a cue list for Sunday". In Service Mode Claude can only look.
 
 For Claude Code, run this in a terminal once StarkLight is in Applications:
 
@@ -33,8 +33,8 @@ For Claude Code, run this in a terminal once StarkLight is in Applications:
 claude mcp add --scope user starklight -- /Applications/StarkLight.app/Contents/MacOS/starklight-mcp
 ```
 
-## What's new in 0.9.0 (build 180)
+## What's new in 0.9.0 (build 182)
 
-Fixes StarkLight closing when the Looks tab opens. Stacked looks now change the LED walls. Friendlier first run: calm Output is off bar, Need help? search works as you type, Save First when replacing a show, and setup guide fixes.
+Saved looks can go straight into the service: Add to Cues on the Looks tab, or Add Look on the cue list. Record Cue now asks for the cue's name, and cues can be renamed from the box under the list. Sunday Mode is now called Service Mode, and it explains itself the first time.
 
 [Every version](https://github.com/stark05av/starklight-releases/releases)
