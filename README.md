@@ -6,7 +6,7 @@ A lighting console for churches, by Stark AV.
 
 | | |
 | --- | --- |
-| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 182)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
+| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 204)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
 | **StarkLight for Claude** | [Download the Claude connector](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight-for-Claude.mcpb) · for Claude Desktop |
 
 ## Install StarkLight
@@ -33,8 +33,8 @@ For Claude Code, run this in a terminal once StarkLight is in Applications:
 claude mcp add --scope user starklight -- /Applications/StarkLight.app/Contents/MacOS/starklight-mcp
 ```
 
-## What's new in 0.9.0 (build 182)
+## What's new in 0.9.0 (build 204)
 
-Saved looks can go straight into the service: Add to Cues on the Looks tab, or Add Look on the cue list. Record Cue now asks for the cue's name, and cues can be renamed from the box under the list. Sunday Mode is now called Service Mode, and it explains itself the first time.
+Steadier and safer for Sunday. StarkLight no longer crashes on a bad number from a file or a remote, and older show files open even when they're missing a setting. Service Mode is now locked for real: while it's on, the phone, Stream Deck, Companion and OSC can only press GO, Back, Blackout and the master, and the word "Sunday" in mode settings now reads "Service". Colours no longer jump when a stacked look is up during a GO, and saving over a look keeps its fade and settings. Walk-in loops keep running after a restart, a GO pressed just before quitting comes back after a restart, and OSC reconnects by itself if its port was busy. The red banner names every universe that isn't sending, and Pre-Service Check now also flags missing fixture types, LED wall videos that can't play, and a phone remote that's switched off. The Service Mode footer fits small screens, faders follow your drag, and Release Everything asks first. The training manual and help match all of this.
 
 [Every version](https://github.com/stark05av/starklight-releases/releases)
