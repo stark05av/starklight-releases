@@ -6,7 +6,7 @@ A lighting console for churches, by Stark AV.
 
 | | |
 | --- | --- |
-| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 225)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
+| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 226)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
 | **StarkLight for Claude** | [Download the Claude connector](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight-for-Claude.mcpb) · for Claude Desktop |
 
 ## Install StarkLight
@@ -33,8 +33,8 @@ For Claude Code, run this in a terminal once StarkLight is in Applications:
 claude mcp add --scope user starklight -- /Applications/StarkLight.app/Contents/MacOS/starklight-mcp
 ```
 
-## What's new in 0.9.0 (build 225)
+## What's new in 0.9.0 (build 226)
 
-Lots of fixes for Sunday. Recording a cue mid-fade stores where the fade is going. Deleting a cue only removes it from that list. Holding Space or T no longer fires over and over. Planning Center updates keep your hand-made cues in place. Remotes can now play a cue in a chosen list. Steadier lights when copies, LED walls and palettes mix.
+Pressing a level-only stacked look while the stage fades out no longer flashes lights white at the end of the fade.
 
 [Every version](https://github.com/stark05av/starklight-releases/releases)
