@@ -6,7 +6,7 @@ A lighting console for churches, by Stark AV.
 
 | | |
 | --- | --- |
-| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 240)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
+| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 243)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
 | **StarkLight for Claude** | [Download the Claude connector](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight-for-Claude.mcpb) · for Claude Desktop |
 
 ## Install StarkLight
@@ -33,8 +33,8 @@ For Claude Code, run this in a terminal once StarkLight is in Applications:
 claude mcp add --scope user starklight -- /Applications/StarkLight.app/Contents/MacOS/starklight-mcp
 ```
 
-## What's new in 0.9.0 (build 240)
+## What's new in 0.9.0 (build 243)
 
-Post-service update: Clear Changes fades; Duplicate and Copy/Paste cues; songs inside a cue list with big song buttons and a tempo per song; trigger Buttons beside the faders (phone, Stream Deck, Companion, MIDI/OSC); Preview for trying changes before the room sees them; sparkle Floor starts at 40%; Service Mode remotes can play songs, cues and buttons; Claude tools for all of it.
+Claude can now build a whole weekend of looks and cues in a few steps, check the show against the room's limits before service, and always uses the tools that match your installed StarkLight.
 
 [Every version](https://github.com/stark05av/starklight-releases/releases)
