@@ -6,7 +6,7 @@ A lighting console for churches, by Stark AV.
 
 | | |
 | --- | --- |
-| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 248)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
+| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 254)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
 | **StarkLight for Claude** | [Download the Claude connector](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight-for-Claude.mcpb) · for Claude Desktop |
 
 ## Install StarkLight
@@ -33,8 +33,8 @@ For Claude Code, run this in a terminal once StarkLight is in Applications:
 claude mcp add --scope user starklight -- /Applications/StarkLight.app/Contents/MacOS/starklight-mcp
 ```
 
-## What's new in 0.9.0 (build 248)
+## What's new in 0.9.0 (build 254)
 
-Rehearse with the song: attach a song's reference track (a file or from Planning Center) to a song in the cue list, play it from this computer, and let cues fire themselves at set times in the track. Tracks are for rehearsal only and turn off in Service Mode.
+Songs can now be added from a step template (Low to Big), each with its own colours set on the song's header in the cue list. On the phone, a song's button opens its steps.
 
 [Every version](https://github.com/stark05av/starklight-releases/releases)
