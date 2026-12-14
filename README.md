@@ -6,7 +6,7 @@ A lighting console for churches, by Stark AV.
 
 | | |
 | --- | --- |
-| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 227)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
+| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 230)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
 | **StarkLight for Claude** | [Download the Claude connector](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight-for-Claude.mcpb) · for Claude Desktop |
 
 ## Install StarkLight
@@ -33,8 +33,8 @@ For Claude Code, run this in a terminal once StarkLight is in Applications:
 claude mcp add --scope user starklight -- /Applications/StarkLight.app/Contents/MacOS/starklight-mcp
 ```
 
-## What's new in 0.9.0 (build 227)
+## What's new in 0.9.0 (build 230)
 
-Typing an IP address in Outputs no longer drops the lights. The Pre-Service Check now catches an interface that's stuck before its first frame. Splitting a batten no longer makes a running chase jump.
+Claude can now build many looks at once without changing what's on stage. Shows can keep limits, like "the back wall never goes over 17%", and Claude warns before going past them. Patch has a new Role column (house, front, band backlight and so on). Pulse, Chase, Strobe and Sparkle have a Floor slider, so lights never drop fully dark. Cue lists can follow their looks: change a look and its cues update.
 
 [Every version](https://github.com/stark05av/starklight-releases/releases)
