@@ -6,7 +6,7 @@ A lighting console for churches, by Stark AV.
 
 | | |
 | --- | --- |
-| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 230)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
+| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 240)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
 | **StarkLight for Claude** | [Download the Claude connector](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight-for-Claude.mcpb) · for Claude Desktop |
 
 ## Install StarkLight
@@ -33,8 +33,8 @@ For Claude Code, run this in a terminal once StarkLight is in Applications:
 claude mcp add --scope user starklight -- /Applications/StarkLight.app/Contents/MacOS/starklight-mcp
 ```
 
-## What's new in 0.9.0 (build 230)
+## What's new in 0.9.0 (build 240)
 
-Claude can now build many looks at once without changing what's on stage. Shows can keep limits, like "the back wall never goes over 17%", and Claude warns before going past them. Patch has a new Role column (house, front, band backlight and so on). Pulse, Chase, Strobe and Sparkle have a Floor slider, so lights never drop fully dark. Cue lists can follow their looks: change a look and its cues update.
+Post-service update: Clear Changes fades; Duplicate and Copy/Paste cues; songs inside a cue list with big song buttons and a tempo per song; trigger Buttons beside the faders (phone, Stream Deck, Companion, MIDI/OSC); Preview for trying changes before the room sees them; sparkle Floor starts at 40%; Service Mode remotes can play songs, cues and buttons; Claude tools for all of it.
 
 [Every version](https://github.com/stark05av/starklight-releases/releases)
