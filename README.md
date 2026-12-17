@@ -6,7 +6,7 @@ A lighting console for churches, by Stark AV.
 
 | | |
 | --- | --- |
-| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 275)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
+| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 283)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
 | **StarkLight for Claude** | [Download the Claude connector](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight-for-Claude.mcpb) · for Claude Desktop |
 
 ## Install StarkLight
@@ -33,8 +33,8 @@ For Claude Code, run this in a terminal once StarkLight is in Applications:
 claude mcp add --scope user starklight -- /Applications/StarkLight.app/Contents/MacOS/starklight-mcp
 ```
 
-## What's new in 0.9.0 (build 275)
+## What's new in 0.9.0 (build 283)
 
-APC mini: Edit Pads lets you choose what any pad plays (a song, cue, look or button) and its colour.
+Service Mode can now run on a touchscreen: songs keep their place, tap a song to see its cues, and Fade to Black, Release and Blackout need a 1-second hold. Also: song buttons no longer shift when you add cues, Service Mode says why it's on, deleted lights can be put back, warnings when a song is dark or a step is built on another, per-cue step motion, quitting leaves the house lights on, and automatic show backups.
 
 [Every version](https://github.com/stark05av/starklight-releases/releases)
