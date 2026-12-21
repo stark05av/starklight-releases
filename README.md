@@ -6,7 +6,7 @@ A lighting console for churches, by Stark AV.
 
 | | |
 | --- | --- |
-| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 355)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
+| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 361)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
 | **StarkLight for Claude** | [Download the Claude connector](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight-for-Claude.mcpb) · for Claude Desktop |
 
 ## Install StarkLight
@@ -33,8 +33,8 @@ For Claude Code, run this in a terminal once StarkLight is in Applications:
 claude mcp add --scope user starklight -- /Applications/StarkLight.app/Contents/MacOS/starklight-mcp
 ```
 
-## What's new in 0.9.0 (build 355)
+## What's new in 0.9.0 (build 361)
 
-Planning Center sync now stays on today's plan between services, keeps your cue edits when it updates, and keeps a copy of last week's list. Adds the Fix Log for quick fixes, starter movement and wall layers, and 2D/3D and groups in Stage View.
+Only one effect layer runs at a time now, and effects are turned on by hand from the Layers switches or their keys, never by a cue. To run two effects together, right-click a layer and choose Combine With.
 
 [Every version](https://github.com/stark05av/starklight-releases/releases)
