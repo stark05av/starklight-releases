@@ -6,7 +6,7 @@ A lighting console for churches, by Stark AV.
 
 | | |
 | --- | --- |
-| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 299)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
+| **StarkLight for Mac** | [Download StarkLight 0.9.0 (build 340)](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight.dmg) · macOS 14.0 or later |
 | **StarkLight for Claude** | [Download the Claude connector](https://github.com/stark05av/starklight-releases/releases/latest/download/StarkLight-for-Claude.mcpb) · for Claude Desktop |
 
 ## Install StarkLight
@@ -33,8 +33,8 @@ For Claude Code, run this in a terminal once StarkLight is in Applications:
 claude mcp add --scope user starklight -- /Applications/StarkLight.app/Contents/MacOS/starklight-mcp
 ```
 
-## What's new in 0.9.0 (build 299)
+## What's new in 0.9.0 (build 340)
 
-Claude can now read the exact values going out to every light and which channels each panel section and beam ring uses, to track down a light that stays dark.
+Christmas Eve Service Flow: plan moments, Notes and Next Up on the touchscreen. Plus Quick Fix for tonight, a Stage View window, movement size per step, and built-in functions for the Boulder and Rockville strobe bar.
 
 [Every version](https://github.com/stark05av/starklight-releases/releases)
